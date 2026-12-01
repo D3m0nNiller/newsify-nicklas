@@ -23,7 +23,7 @@ export default function Archive() {
     // Group articles by their original fetched category
     const groupedArticles = savedArticles.reduce((groups, article) => {
         const category = article.savedCategory || "Other"
-
+        //reduce.() adds more "article" into an "articles" array instead of one whole new data
         const existingGroup = groups.find(
             group => group.category === category
         )
@@ -39,6 +39,8 @@ export default function Archive() {
 
         return groups
     }, [])
+    console.log(groupedArticles);
+
 
     // CATEGORY ANIMATION FUNCTIONS
 
